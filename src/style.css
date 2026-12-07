@@ -1,0 +1,21 @@
+:root {
+  --bg: #0d1117;
+  --panel: rgba(22, 27, 34, 0.82);
+  --line: rgba(240, 246, 252, 0.12);
+  --text: #e6edf3;
+  --muted: #8b949e;
+  --accent: #3fb950;
+  --accent-soft: rgba(63, 185, 80, 0.18);
+  --warn: #d29922;
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+}
